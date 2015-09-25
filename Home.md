@@ -1,3 +1,1 @@
-Contents:
-* List with useful links
-* Documentation
+There doesn't exist any user documentation yet.
