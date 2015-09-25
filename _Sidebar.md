@@ -1,1 +1,1 @@
-Useful Links
+[Useful Links](https://github.com/sschaef/ide-research/wiki/Useful-Links)
