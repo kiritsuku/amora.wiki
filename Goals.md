@@ -2,7 +2,26 @@
 
 This document contains a non finished list of points that should be resolved by this research platform. Since there is a lot wrong with the tools we have today, how they work together and how they solve our problems the ideas in this document describe as a whole a new model that, once it is implemented, can move productivity - as I imagine it - a big step forward.
 
-### There needs to be a single unified interface for all tools
+### Unified Interface
+
+The universal idea is that there should exist only one tool. There shouldn't be a distinction in user area between IDEs, documentation tools, build tools, the command line compiler, the formatting tool, linting tools etc. Of course in developer area these tools should still be different but for users it is a good decision to not care about the differences.
+```
++--------+   +--------------+   +---------+   +--------------+   +----------------------+
+| editor |   | command line |   | browser |   | IDE frontend |   | <any other frontend> |
++--------+   +--------------+   +---------+   +--------------+   +----------------------+
+    |               |                |               |                     |
+    +---------------+----------------+------+--------+---------------------+
+                                            |
+                                  +---------+--------+
+                                  | tooling platform |
+                                  +---------+--------+
+                                            |
+    +-----------------+-----------------+---+----------------+---------------------+
+    |                 |                 |                    |                     |
++----------+   +-------------+   +------------+   +-------------------+   +------------------+
+| compiler |   | IDE backend |   | build tool |   | command line tool |   | <any other tool> |
++----------+   +-------------+   +------------+   +-------------------+   +------------------+
+```
 
 ### IDEs and Browsers need to be unified
 
@@ -10,7 +29,7 @@ This document contains a non finished list of points that should be resolved by 
 
 ### It should be possible to display literally everything in any way we like
 
-### Modal navigating
+### Modal Navigating
 
 Vim showed the strength of modal editing: Simple editing operations can be combined to more complex ones. This is powerful since it avoids the learning of endless of key combinations. Once one finds a way to split a complex operation in more trivial tasks, it is easy to express the problem in Vim.
 
@@ -19,3 +38,5 @@ I think modal navigating is the next step forward. Instead of limiting it to tex
 Example: The most important Vim modes `Insert`, `Normal` and `Visual Selection` would be available in the well known way. An user could display the execute git commands of an arbitrary repository and display their results in the text editor. However this is not always the most efficient way to display and even edit the result. In case we display the git history, it would be useful to switch to a git history view, which can display the history as a real graph and not only as a simulated graph in the editor. This git history view would be a new mode, which not only allow displaying but can also allow editing either through key combinations or through drag & drop of commits, branches or tags with the mouse.
 
 Given that it is useful to understand different modes as specializations or as abstractions of other modes, modal navigating can be referenced in a more user friendly way as zooming with the two operations of zooming in and zooming out to different levels. On the most outer level, we would be in a "universe" mode, which would give an overview of the current project. It could list the root directory structure, the root package or module structure and other semantic information about the project like the information of the build tool, the name of the project, the contributors or stats. From there we could zoom in to the list of packages or modules, which would enable refactoring support and editing functionality on the text. The next zoom level could be a class or file structure. The classes could be displayed in an UML like way as rectangles, with dependency relationships to each other. From here would could do further zooming to class member level, to expressions level and even to single tokens. As can be seen, each level provides different functionality and displaying/rendering variants.
+
+### Modular Architecture
