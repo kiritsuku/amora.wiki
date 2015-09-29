@@ -73,3 +73,5 @@ Given that it is useful to understand different modes as specializations or as a
 
 - Scaling platform by the need of the user. IDE users have different needs than editor-only users.
 - Trading platform for modules
+
+### Resource Identifiers and Resource Components
