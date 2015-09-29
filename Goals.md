@@ -1,4 +1,4 @@
-# Goals of this research platform
+# Goals of this Research Platform
 
 This document contains a non finished list of points that should be resolved by this research platform. Since there is a lot wrong with the tools we have today, how they work together and how they solve our problems the ideas in this document describe as a whole a new model that, once it is implemented, can move productivity - as I imagine it - a big step forward.
 
@@ -27,7 +27,7 @@ In the following there is an overview of the architecture:
 
 As one can see, all tools in the backend layer are hidden between an unified interface, which is used by different tools in the presentation layer. The presentation layer is meant to be lightweight. It should mostly provide rendering, displaying and user interaction logic. All the data should be stored in the backend layer, were it can easily be shared between multiple frontends.
 
-### Unite Editor With Browser
+### Unite Editor with Browser
 
 Browsers have become powerful platforms - they are finally able to handle the needs of a complex application like an IDE. Not only can they display an editor, they can also render all sort of things - from 2D images to 3D games. Obviously we want to have this power in our IDE. Rendering the commit and branch history of a version control system as a real graph and not just as some ASCII text, rendering the dependency relationships of the classes in our application as a 3D star universe or directly editing the rendered HTML output of our Markdown code are only some of the possibilities modern Browsers can give us. We could literally display everything in any way we like.
 
@@ -35,7 +35,7 @@ Nevertheless, these features don't come for free. If we would implement these fe
 
 ### Documentation needs to be available in the IDE and not just in the browser or in any separate tool
 
-### Central Place For Documentation
+### Central Place for Documentation
 
 ### Modal Navigating
 
