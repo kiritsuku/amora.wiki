@@ -1,4 +1,4 @@
-# Goals of this Research Platform
+# Goals of This Research Platform
 
 This document contains a non finished list of points that should be resolved by this research platform. Since there is a lot wrong with the tools we have today, how they work together and how they solve our problems the ideas in this document describe as a whole a new model that, once it is implemented, can move productivity - as I imagine it - a big step forward.
 
@@ -8,21 +8,21 @@ The universal idea is that there should exist only one tool. There shouldn't be 
 
 In the following there is an overview of the architecture:
 ```
-+--------+   +--------------+   +---------+   +--------------+   +----------------------+
-| editor |   | command line |   | browser |   | IDE frontend |   | <any other frontend> |       (presentation)
-+---+----+   +------+-------+   +----+----+   +------+-------+   +---------+------------+
-    |               |                |               |                     |
-    +---------------+----------------+------+--------+---------------------+                    (protocol)
++--------+   +--------------+   +---------+   +--------------+   +-------+
+| Editor |   | Command Line |   | Browser |   | IDE Frontend |   | <...> |             (presentation)
++---+----+   +------+-------+   +----+----+   +------+-------+   +---+---+
+    |               |                |               |               |
+    +---------------+----------------+------+--------+---------------+                 (protocol)
                                             |
                                   +---------+--------+
-                                  | tooling platform |
+                                  | Tooling Platform |
                                   +---------+--------+
                                             |
-     +----------------+-----------------+---+----------------+---------------------+            (protocol)
-     |                |                 |                    |                     |
-+----+-----+   +------+------+   +------+-----+   +----------+--------+   +--------+---------+
-| compiler |   | IDE backend |   | build tool |   | command line tool |   | <any other tool> |  (backend)
-+----------+   +-------------+   +------------+   +-------------------+   +------------------+
+     +----------------+-----------------+---+----------------+----------------+        (protocol)
+     |                |                 |                    |                |
++----+-----+   +------+------+   +------+-----+   +----------+--------+   +---+---+
+| Compiler |   | IDE Backend |   | Build Tool |   | Command Line Tool |   | <...> |    (backend)
++----------+   +-------------+   +------------+   +-------------------+   +-------+
 ```
 
 As one can see, all tools in the backend layer are hidden between an unified interface, which is used by different tools in the presentation layer. The presentation layer is meant to be lightweight. It should mostly provide rendering, displaying and user interaction logic. All the data should be stored in the backend layer, were it can easily be shared between multiple frontends.
@@ -33,9 +33,31 @@ Browsers have become powerful platforms - they are finally able to handle the ne
 
 Nevertheless, these features don't come for free. If we would implement these features poorly slow performance and huge memory usage would be the result. This is the point where the unified interface to our tooling infrastructure comes to mind. The data would be stored in the backend in an efficient and distinct way. Mapping functions need to be responsible for converting user actions in the UI that operate on rendered data to a internal distinct representation and back again to the rendered output once the internal data changed.
 
-### Documentation needs to be available in the IDE and not just in the browser or in any separate tool
+In order that such a mapping can work at all, everything needs to be treated as an editor. Navigating through a text file or editing it should make no difference to navigating or editing a directory explorer or the history view of a VCS. By wiring the mapping functions, which convert from rendered content to internal one and vice versa, we could switch between an arbitrary number of representation on the presentation layer, without changing the representation of the internal data. This is depicted by the following picture:
+
+```
+         +------+   +-------------------+   +-------+   +-------+
+         | Text |   | Rendered Markdown |   | Graph |   | <...> |
+         +--+---+   +---------+---------+   +---+---+   +---+---+
+            |                 |                 |           |
+            +-----------------+---------+-------+-----------+
+                                        |
+                            +-----------+-------------+
+                            | Internal Data Structure |
+                            +-----------+-------------+
+                                        |
+    +-------------+-------------------+-+----------------+---------------+------------+
+    |             |                   |                  |               |            |
++---+--+   +------+------+   +--------+-------+   +------+------+   +----+----+   +---+---+
+| File |   | Remote File |   | Multiple Files |   | Web Service |   | Process |   | <...> |
++------+   +-------------+   +----------------+   +-------------+   +---------+   +-------+
+```
+
+As one can see, it doesn't matter how and where a file is stored. There is one single data structure that allows different representation to synchronize their state.
 
 ### Central Place for Documentation
+
+Documentation needs to be available in the IDE and not just in the browser or in any separate tool
 
 ### Modal Navigating
 
