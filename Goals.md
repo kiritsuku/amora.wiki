@@ -53,7 +53,7 @@ In order that such a mapping can work at all, everything needs to be treated as 
 +------+   +-------------+   +----------------+   +-------------+   +---------+   +-------+
 ```
 
-As one can see, it doesn't matter how and where a file is stored. There is one single data structure that allows different representation to synchronize their state.
+As one can see, it doesn't matter how and where a file is stored. There is one single data structure that allows different representations to synchronize their state. It no longer matters if a text editor really represents text, it could also represent rendered HTML code or rendered Markdown code. With this model it is trivially possible to even render different parts of an editor in different ways. A string literal that contains a SQL query can be rendered with SQL highlighting, while the rest of the document are still highlighted by the host language. A doc comment could be converted to HTML and then directly displayed and edited in the editor - users no longer would have to learn and use the data representation that can be understood by the parser of the doc comment.
 
 ### Central Place for Documentation
 
@@ -70,3 +70,6 @@ Example: The most important Vim modes `Insert`, `Normal` and `Visual Selection` 
 Given that it is useful to understand different modes as specializations or as abstractions of other modes, modal navigating can be referenced in a more user friendly way as zooming with the two operations of zooming in and zooming out to different levels. On the most outer level, we would be in a "universe" mode, which would give an overview of the current project. It could list the root directory structure, the root package or module structure and other semantic information about the project like the information of the build tool, the name of the project, the contributors or stats. From there we could zoom in to the list of packages or modules, which would enable refactoring support and editing functionality on the text. The next zoom level could be a class or file structure. The classes could be displayed in an UML like way as rectangles, with dependency relationships to each other. From here would could do further zooming to class member level, to expressions level and even to single tokens. As can be seen, each level provides different functionality and displaying/rendering variants.
 
 ### Modular Architecture
+
+- Scaling platform by the need of the user. IDE users have different needs than editor-only users.
+- Trading platform for modules
