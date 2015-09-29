@@ -5,23 +5,27 @@ This document contains a non finished list of points that should be resolved by 
 ### Unified Interface
 
 The universal idea is that there should exist only one tool. There shouldn't be a distinction in user area between IDEs, documentation tools, build tools, the command line compiler, the formatting tool, linting tools etc. Of course in developer area these tools should still be different but for users it is a good decision to not care about the differences.
+
+In the following there is an overview of the architecture:
 ```
 +--------+   +--------------+   +---------+   +--------------+   +----------------------+
-| editor |   | command line |   | browser |   | IDE frontend |   | <any other frontend> |
-+--------+   +--------------+   +---------+   +--------------+   +----------------------+
+| editor |   | command line |   | browser |   | IDE frontend |   | <any other frontend> |       (presentation)
++---+----+   +------+-------+   +----+----+   +------+-------+   +---------+------------+
     |               |                |               |                     |
-    +---------------+----------------+------+--------+---------------------+
+    +---------------+----------------+------+--------+---------------------+                    (protocol)
                                             |
                                   +---------+--------+
                                   | tooling platform |
                                   +---------+--------+
                                             |
-    +-----------------+-----------------+---+----------------+---------------------+
-    |                 |                 |                    |                     |
-+----------+   +-------------+   +------------+   +-------------------+   +------------------+
-| compiler |   | IDE backend |   | build tool |   | command line tool |   | <any other tool> |
+     +----------------+-----------------+---+----------------+---------------------+            (protocol)
+     |                |                 |                    |                     |
++----+-----+   +------+------+   +------+-----+   +----------+--------+   +--------+---------+
+| compiler |   | IDE backend |   | build tool |   | command line tool |   | <any other tool> |  (backend)
 +----------+   +-------------+   +------------+   +-------------------+   +------------------+
 ```
+
+As one can see, all tools in the backend layer are hidden between an unified interface, which is used by different tools in the presentation layer.
 
 ### IDEs and Browsers need to be unified
 
