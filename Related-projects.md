@@ -5,32 +5,32 @@ Unison (Paul Chiusano):
 Inventing on Principle (Bret Victor):
 - https://www.youtube.com/watch?v=PUv66718DII
 
-Programming with Managed Time (Sean McDirmid)
+Programming with Managed Time (Sean McDirmid):
 - http://research.microsoft.com/en-us/people/smcdirm/managedtime.aspx
 
-Experiments in Code Typography (Sean McDirmid)
+Experiments in Code Typography (Sean McDirmid):
 - http://research.microsoft.com/en-us/projects/liveprogramming/typography.aspx
 
-Policy (Paul Phillips)
+Policy (Paul Phillips):
 - https://news.ycombinator.com/item?id=8276565
 
-LightTable (Chris Granger)
+LightTable (Chris Granger):
 - https://github.com/LightTable/LightTable
 
-Aurora (Chris Granger)
+Aurora (Chris Granger):
 - https://www.youtube.com/watch?v=L6iUm_Cqx2s
 - http://www.chris-granger.com/2014/03/27/toward-a-better-programming/
 
-Extempore (Andrew Sorensen)
+Extempore (Andrew Sorensen):
 - http://extempore.moso.com.au/
 
 Future Programming:
 - http://www.future-programming.org/call.html
 
-Lamdu:
+Lamdu (Eyal Lotem):
 - https://github.com/Peaker/lamdu
 
-Eve:
+Eve (Chris Granger):
 - https://github.com/witheve/Eve/blob/dev/design/bibliography.md
 
 Swiboe:
@@ -47,3 +47,6 @@ Hate Eclipse:
 
 JUnit Lambda:
 - https://www.youtube.com/watch?v=Ai6M5G90Mlg
+
+Prosemirror (Marijn Haverbeke):
+- https://github.com/ProseMirror/prosemirror
