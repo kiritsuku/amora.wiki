@@ -31,9 +31,11 @@ As one can see, all tools in the backend layer are hidden between an unified int
 
 Browsers have become powerful platforms - they are finally able to handle the needs of a complex application like an IDE. Not only can they display an editor, they can also render all sort of things - from 2D images to 3D games. Obviously we want to have this power in our IDE. Rendering the commit and branch history of a version control system as a real graph and not just as some ASCII text, rendering the dependency relationships of the classes in our application as a 3D star universe or directly editing the rendered HTML output of our Markdown code are only some of the possibilities modern Browsers can give us. We could literally display everything in any way we like.
 
-Nevertheless, these features don't come for free. If we would implement these features poorly slow performance and huge memory usage would be the result. This is the point where the unified interface to our tooling infrastructure comes to mind. The data would be stored in the backend in an efficient and distinct way.
+Nevertheless, these features don't come for free. If we would implement these features poorly slow performance and huge memory usage would be the result. This is the point where the unified interface to our tooling infrastructure comes to mind. The data would be stored in the backend in an efficient and distinct way. Mapping functions need to be responsible for converting user actions in the UI that operate on rendered data to a internal distinct representation and back again to the rendered output once the internal data changed.
 
 ### Documentation needs to be available in the IDE and not just in the browser or in any separate tool
+
+### Central Place For Documentation
 
 ### Modal Navigating
 
