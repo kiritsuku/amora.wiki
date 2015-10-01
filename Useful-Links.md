@@ -28,3 +28,6 @@ JavaScript libraries:
 Scalameta:
 * https://github.com/xeno-by/project-honeybadger/blob/master/Test.scala
 * https://github.com/xeno-by/scalameta/blob/master/scalameta/src/main/scala/scala/meta/semantic/Api.scala
+
+Vim:
+* [A Narrow Region Plugin](https://github.com/chrisbra/NrrwRgn)
