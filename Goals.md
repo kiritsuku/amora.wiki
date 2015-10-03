@@ -55,9 +55,43 @@ In order that such a mapping can work at all, everything needs to be treated as 
 
 As one can see, it doesn't matter how and where a file is stored. There is one single data structure that allows different representations to synchronize their state. It no longer matters if a text editor really represents text, it could also represent rendered HTML code or rendered Markdown code. With this model it is trivially possible to even render different parts of an editor in different ways. A string literal that contains a SQL query can be rendered with SQL highlighting, while the rest of the document are still highlighted by the host language. A doc comment could be converted to HTML and then directly displayed and edited in the editor - users no longer would have to learn and use the data representation that can be understood by the parser of the doc comment.
 
-### Central Place for Documentation
+### Fuse Documentation Tools with IDE Functionality
 
-Documentation needs to be available in the IDE and not just in the browser or in any separate tool
+Nowadays documentation tools are far away from being as good as they could be. There are a few central aspects which should count:
+
+1. Central interchange platform for all sorts of contributions
+1. Documentation needs to be available directly in the IDE
+1. Documentation needs to be interactive
+1. Built-in quality management
+
+The first point is a huge milestone and not easy to implement, but absolutely necessary if the subsequent points need to be moved to reality. Instead of forcing every user to host their own website with their documentation, they should all contribute to a single system, which potentially can remove huge contribution barriers.
+
+```
++---------+   +---------+   +---------+
+| User 11 |   | User 12 |   | User 1N |
++---+-----+   +---+-----+   +---+-----+
+    |             |             |
+    +-----+-------+-------------+
+          |
++---------+-+   +-----------+   +--------+   +-----------+
+| Company 1 |   | Company 2 |   | User 1 |   | Company N |
++-----------+   +-----------+   +--------+   +-----------+
+
++---------------------------+
+| Central Interchange Point |
++---------------------------+
+
+```
+
+The second point should be straightforward to implement once the IDE is fused with the browser and the interchange platform exists. It would give us the possibility to integrate documentation transparently into IDE functionalities.
+
+TODO
+
+### Decentralized Content Hosting Platform for Semantic Information
+
+Usually both users and content creators have to use question and answer sites (Stackoverflow, ...), code hosting sites (Github, ...), library hosting sites (Maven Central, ...), personal documentation (Github sites, other hosting platforms, ...), mailing lists, forums, social networks or search engines in order to provide or find content. It is a huge problem that there exist no tool that can access all of these sites at once. Search engines come closest to a central content finding platform but they have the problem that they can't provide semantic information.
+
+TODO
 
 ### Modal Navigating
 
@@ -74,4 +108,12 @@ Given that it is useful to understand different modes as specializations or as a
 - Scaling platform by the need of the user. IDE users have different needs than editor-only users.
 - Trading platform for modules
 
+TODO
+
+### Semantic Web
+
+TODO
+
 ### Resource Identifiers and Resource Components
+
+TODO
