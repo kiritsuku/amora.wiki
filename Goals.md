@@ -117,3 +117,9 @@ TODO
 ### Resource Identifiers and Resource Components
 
 TODO
+
+### Scalable and Reactive Platform
+
+The platform shoudl be interesting to minimalists, i.e. users that already use editors like Vim, Sublime Text etc. in their daily lives but also to out-of-the-box-experience users, i.e. users of IDEs. On the one side additional features shouldn't slow down editing experience or even block users until the IDE has done its job. On the other side a minimal installation should always be able to be upgraded to a more powerful IDE.
+
+TODO
