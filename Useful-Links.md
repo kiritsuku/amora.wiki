@@ -29,5 +29,9 @@ Scalameta:
 * https://github.com/xeno-by/project-honeybadger/blob/master/Test.scala
 * https://github.com/xeno-by/scalameta/blob/master/scalameta/src/main/scala/scala/meta/semantic/Api.scala
 
-Vim:
+NeoVim:
 * [A Narrow Region Plugin](https://github.com/chrisbra/NrrwRgn)
+
+Installation problems with python:
+* [virtualenv](http://stackoverflow.com/a/13958308/2621536)
+* [How to use `nvim` with Python extension without installing `neovim` python package into system Python](https://github.com/neovim/neovim/issues/3396)
