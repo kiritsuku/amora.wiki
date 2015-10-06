@@ -31,6 +31,7 @@ Scalameta:
 
 NeoVim:
 * [A Narrow Region Plugin](https://github.com/chrisbra/NrrwRgn)
+* [substitute preview](https://github.com/osyo-manga/vim-over)
 
 Installation problems with python:
 * [virtualenv](http://stackoverflow.com/a/13958308/2621536)
