@@ -50,3 +50,7 @@ JUnit Lambda:
 
 Prosemirror (Marijn Haverbeke):
 - https://github.com/ProseMirror/prosemirror
+
+Jan Paul Posma:
+- [Visualising program execution](https://www.youtube.com/watch?v=Ml6Dp3F4Inc)
+- [omniscient-debugging](https://github.com/janpaul123/omniscient-debugging)
