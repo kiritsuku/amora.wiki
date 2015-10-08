@@ -103,8 +103,6 @@ But we can go one step further. Documentation does not only mean code documentat
 
 A platform where a lot of people contribute needs some form of quality management of the content. It can be an automatic one, a manual one or a mix of both. The automatic approach has limitations, since computers do not understand information in a semantic way. With heuristics it would be possible to filter out especially spam content but a manual approach is for sure required for everything that goes beyond that. The principle behind StackOverflow, which relies on up- and downvoting and volunteers that sort out reported content, works very well and therefore should also be supported.
 
-TODO
-
 ### Decentralized Content Hosting Platform for Semantic Information
 
 Usually both users and content creators have to use question and answer sites (Stackoverflow, ...), code hosting sites (Github, ...), library hosting sites (Maven Central, ...), personal documentation (Github sites, other hosting platforms, ...), mailing lists, forums, social networks or search engines in order to provide or find content. It is a huge problem that there exist no tool that can access all of these sites at once. Search engines come closest to a central content finding platform but they have the problem that they can't provide semantic information.
