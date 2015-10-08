@@ -89,15 +89,19 @@ Very good and popular examples that show that such a central interchange point i
 
 #### Documentation needs to be available directly in the IDE
 
-This point should be straightforward to implement once the IDE is fused with the browser and the interchange platform exists. It would give us the possibility to integrate documentation transparently into IDE functionalities. Modern IDEs provide a lot of useful features like type searching, type hierarchies, code editors, diff viewers and so on, which are all useful features for a documentation tool. Reimplementing them should not be necessary, in fact it is mostly not even done because it would require to much resources.
+This point should be straightforward to implement once the IDE is fused with the browser and the interchange platform exists. It would give us the possibility to integrate documentation transparently into IDE functionalities. Modern IDEs provide a lot of useful features like type searching, type hierarchies, code editors, diff viewers and so on, which are all useful features for a documentation tool. Reimplementing them should not be necessary, in fact it is mostly not even done because it would require to much resources to implement all of theses features.
 
-TODO
+By sharing the IDE implementations with the documentation tools, no further reimplementation of core functionality would be required - instead all resources can be put into user experience regarding displaying data and interacting with it. On the other side, once documentation tools operate on the same data structures as IDEs do, all of the powerful documentation interaction functionality would be available in IDEs. In short, both worlds would profit immensely.
 
 #### Documentation needs to be interactive
 
-TODO
+StackOverflow showed that static documentation is not enough. Most programming languages generate code documentation out of strings or comments that are embedded in the source code, which is exactly the opposite of interactive or dynamic content. While the documentation can be easily changed when the sources are available, regeneration of the mostly HTML part is still costly. Also, since writing access to the sources is required in order to improve the documentation, most people can't or won't do it. StackOverflow showed how to do it. Everyone who has a StackOverflow account can change the help to improve the content. A built-in reputation system and up- and downvoting functionality form a quality management system, which filters out wrong or just bad content. Since StackOverflow works so well, the default code documentation tool of a programming language should work in a similar way.
+
+But we can go one step further. Documentation does not only mean code documentation, it also means code examples, user and developer documentation, tutorials, books, questions and answers on StackOverflow or on mailing lists, personal homepages and so on and so forth. Everything that relates to a project is documentation. Right now, all existing programming languages have the same problem: They require a huge implicit knowledge base. As a user you have to know a lot of different sources to get documentation and finding these sources often is a process that takes years, in fact this process never finishes because old sources get removed and new sources get added. Today, search engines fill the gap of finding these sources but most search engines have one problem: They do not understand data in a semantic way. You can not tell your search engine what exactly you are looking for. An IDE however has way more semantic knowledge - obviously we want to built tools that support an information search with all of this knowledge. However, getting there is not easy and is explained in the subsequent points.
 
 #### Built-in quality management
+
+A platform where a lot of people contribute needs some form of quality management of the content. It can be an automatic one, a manual one or a mix of both. The automatic approach has limitations, since computers do not understand information in a semantic way. With heuristics it would be possible to filter out especially spam content but a manual approach is for sure required for everything that goes beyond that. The principle behind StackOverflow, which relies on up- and downvoting and volunteers that sort out reported content, works very well and therefore should also be supported.
 
 TODO
 
