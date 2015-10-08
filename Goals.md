@@ -64,6 +64,8 @@ Nowadays documentation tools are far away from being as good as they could be. T
 1. Documentation needs to be interactive
 1. Built-in quality management
 
+#### Central interchange platform for all sorts of contributions
+
 The first point is a huge milestone and not easy to implement, but absolutely necessary if the subsequent points need to be moved to reality. Instead of forcing every user to host their own website with their documentation, they should all contribute to a single system, which potentially can remove huge contribution barriers.
 
 ```
@@ -82,6 +84,10 @@ The first point is a huge milestone and not easy to implement, but absolutely ne
 +---------------------------+
 
 ```
+
+Very good and popular examples that show that such a central interchange point is an important feature are StackOverflow and Github. They both revolutionized how communities are organized and how they keep their data. In contrast to these examples, the central interchange point, which I suggest, should support a decentralized model because it need to be available locally, i.e. without Internet access, and may also be hidden behind organization structures, which is both difficult to do if there is only once single central point that keeps all the data. Instead, there should exist some last instance, which at least caches all the public data and some earlier instances, which act mostly as load distribution points but whose data needs to be synchronized with the most central node. This model is similar to how package management for most Linux distributions works, where everyone can contribute packages through third party hosts, but at least there exists a central system that keeps the nodes organized.
+
+#### Documentation needs to be available directly in the IDE
 
 The second point should be straightforward to implement once the IDE is fused with the browser and the interchange platform exists. It would give us the possibility to integrate documentation transparently into IDE functionalities.
 
