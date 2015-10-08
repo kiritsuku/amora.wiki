@@ -66,7 +66,7 @@ Nowadays documentation tools are far away from being as good as they could be. T
 
 #### Central interchange platform for all sorts of contributions
 
-The first point is a huge milestone and not easy to implement, but absolutely necessary if the subsequent points need to be moved to reality. Instead of forcing every user to host their own website with their documentation, they should all contribute to a single system, which potentially can remove huge contribution barriers.
+This point is a huge milestone and not easy to implement, but absolutely necessary if the subsequent points need to be moved to reality. Instead of forcing every user to host their own website with their documentation, they should all contribute to a single system, which potentially can remove huge contribution barriers.
 
 ```
 +---------+   +---------+   +---------+
@@ -89,7 +89,15 @@ Very good and popular examples that show that such a central interchange point i
 
 #### Documentation needs to be available directly in the IDE
 
-The second point should be straightforward to implement once the IDE is fused with the browser and the interchange platform exists. It would give us the possibility to integrate documentation transparently into IDE functionalities.
+This point should be straightforward to implement once the IDE is fused with the browser and the interchange platform exists. It would give us the possibility to integrate documentation transparently into IDE functionalities. Modern IDEs provide a lot of useful features like type searching, type hierarchies, code editors, diff viewers and so on, which are all useful features for a documentation tool. Reimplementing them should not be necessary, in fact it is mostly not even done because it would require to much resources.
+
+TODO
+
+#### Documentation needs to be interactive
+
+TODO
+
+#### Built-in quality management
 
 TODO
 
