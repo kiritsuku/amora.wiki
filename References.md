@@ -1,3 +1,5 @@
+This document contains a list of references, related projects, articles, blog posts, papers and so on.
+
 Unison (Paul Chiusano):
 - https://news.ycombinator.com/item?id=9512955
 - http://unisonweb.org/
@@ -54,3 +56,6 @@ Prosemirror (Marijn Haverbeke):
 Jan Paul Posma:
 - [Visualising program execution](https://www.youtube.com/watch?v=Ml6Dp3F4Inc)
 - [omniscient-debugging](https://github.com/janpaul123/omniscient-debugging)
+
+Oliver Steele:
+- [The IDE Divide](http://blog.osteele.com/posts/2004/11/ides/)
