@@ -1,9 +1,6 @@
-.. contents:: Contents of this Document
-
-Goals of This Research Platform
-===============================
-
 This document contains a non finished list of points that should be resolved by this research platform. Since there is a lot wrong with the tools we have today, how they work together and how they solve our problems the ideas in this document describe as a whole a new model that, once it is implemented, can move productivity - as I imagine it - a big step forward.
+
+.. contents:: Contents of this Document:
 
 Unified Interface
 =================
