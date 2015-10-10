@@ -1,39 +1,37 @@
 This document contains a list of references, related projects, articles, blog posts, papers and so on.
 
-Unison (Paul Chiusano):
-- https://news.ycombinator.com/item?id=9512955
-- http://unisonweb.org/
+Paul Chiusano:
+- [Unison](http://unisonweb.org/)
+  - https://news.ycombinator.com/item?id=9512955
 
-Inventing on Principle (Bret Victor):
-- https://www.youtube.com/watch?v=PUv66718DII
+Bret Victor:
+- [Inventing on Principle](https://www.youtube.com/watch?v=PUv66718DII)
 
-Programming with Managed Time (Sean McDirmid):
-- http://research.microsoft.com/en-us/people/smcdirm/managedtime.aspx
+Sean McDirmid:
+- [Programming with Managed Time](http://research.microsoft.com/en-us/people/smcdirm/managedtime.aspx)
+- [Experiments in Code Typography](http://research.microsoft.com/en-us/projects/liveprogramming/typography.aspx)
 
-Experiments in Code Typography (Sean McDirmid):
-- http://research.microsoft.com/en-us/projects/liveprogramming/typography.aspx
+Paul Phillips:
+- [Policy](https://news.ycombinator.com/item?id=8276565)
+- [Suffuse: Usable Virtual Filesystems](https://www.youtube.com/watch?v=hV64zD9KxJc)
+  - https://github.com/suffuse/suffuse
 
-Policy (Paul Phillips):
-- https://news.ycombinator.com/item?id=8276565
+Chris Granger:
+- [LightTable](https://github.com/LightTable/LightTable)
+- Aurora
+  - https://www.youtube.com/watch?v=L6iUm_Cqx2s
+  - http://www.chris-granger.com/2014/03/27/toward-a-better-programming/
+- Eve
+  - https://github.com/witheve/Eve/blob/dev/design/bibliography.md
 
-LightTable (Chris Granger):
-- https://github.com/LightTable/LightTable
-
-Aurora (Chris Granger):
-- https://www.youtube.com/watch?v=L6iUm_Cqx2s
-- http://www.chris-granger.com/2014/03/27/toward-a-better-programming/
-
-Extempore (Andrew Sorensen):
-- http://extempore.moso.com.au/
+Andrew Sorensen:
+- [Extempore](http://extempore.moso.com.au/)
 
 Future Programming:
 - http://www.future-programming.org/call.html
 
-Lamdu (Eyal Lotem):
-- https://github.com/Peaker/lamdu
-
-Eve (Chris Granger):
-- https://github.com/witheve/Eve/blob/dev/design/bibliography.md
+Eyal Lotem:
+- [Lamdu](https://github.com/Peaker/lamdu)
 
 Swiboe:
 - https://github.com/swiboe/swiboe
@@ -50,8 +48,8 @@ Hate Eclipse:
 JUnit Lambda:
 - https://www.youtube.com/watch?v=Ai6M5G90Mlg
 
-Prosemirror (Marijn Haverbeke):
-- https://github.com/ProseMirror/prosemirror
+Marijn Haverbeke:
+- [Prosemirror](https://github.com/ProseMirror/prosemirror)
 
 Jan Paul Posma:
 - [Visualising program execution](https://www.youtube.com/watch?v=Ml6Dp3F4Inc)
