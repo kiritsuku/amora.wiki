@@ -1,59 +1,59 @@
 This document contains a list of references, related projects, articles, blog posts, papers and so on.
 
-Paul Chiusano:
-- [Unison](http://unisonweb.org/)
-  - https://news.ycombinator.com/item?id=9512955
+- Paul Chiusano:
+  - [Unison](http://unisonweb.org/)
+    - https://news.ycombinator.com/item?id=9512955
 
-Bret Victor:
-- [Inventing on Principle](https://www.youtube.com/watch?v=PUv66718DII)
+- Bret Victor:
+  - [Inventing on Principle](https://www.youtube.com/watch?v=PUv66718DII)
 
-Sean McDirmid:
-- [Programming with Managed Time](http://research.microsoft.com/en-us/people/smcdirm/managedtime.aspx)
-- [Experiments in Code Typography](http://research.microsoft.com/en-us/projects/liveprogramming/typography.aspx)
+- Sean McDirmid:
+  - [Programming with Managed Time](http://research.microsoft.com/en-us/people/smcdirm/managedtime.aspx)
+  - [Experiments in Code Typography](http://research.microsoft.com/en-us/projects/liveprogramming/typography.aspx)
 
-Paul Phillips:
-- [Policy](https://news.ycombinator.com/item?id=8276565)
-- [Suffuse: Usable Virtual Filesystems](https://www.youtube.com/watch?v=hV64zD9KxJc)
-  - https://github.com/suffuse/suffuse
+- Paul Phillips:
+  - [Policy](https://news.ycombinator.com/item?id=8276565)
+  - [Suffuse: Usable Virtual Filesystems](https://www.youtube.com/watch?v=hV64zD9KxJc)
+    - https://github.com/suffuse/suffuse
 
-Chris Granger:
-- [LightTable](https://github.com/LightTable/LightTable)
-- Aurora
-  - https://www.youtube.com/watch?v=L6iUm_Cqx2s
-  - http://www.chris-granger.com/2014/03/27/toward-a-better-programming/
-- Eve
-  - https://github.com/witheve/Eve/blob/dev/design/bibliography.md
+- Chris Granger:
+  - [LightTable](https://github.com/LightTable/LightTable)
+  - Aurora
+    - https://www.youtube.com/watch?v=L6iUm_Cqx2s
+    - http://www.chris-granger.com/2014/03/27/toward-a-better-programming/
+  - Eve
+    - https://github.com/witheve/Eve/blob/dev/design/bibliography.md
 
-Andrew Sorensen:
-- [Extempore](http://extempore.moso.com.au/)
+- Andrew Sorensen:
+  - [Extempore](http://extempore.moso.com.au/)
 
-Future Programming:
-- http://www.future-programming.org/call.html
+- Future Programming:
+  - http://www.future-programming.org/call.html
 
-Eyal Lotem:
-- [Lamdu](https://github.com/Peaker/lamdu)
+- Eyal Lotem:
+  - [Lamdu](https://github.com/Peaker/lamdu)
 
-Swiboe:
-- https://github.com/swiboe/swiboe
+- Swiboe:
+  - https://github.com/swiboe/swiboe
 
-Black-Screen:
-- https://github.com/shockone/black-screen
+- Black-Screen:
+  - https://github.com/shockone/black-screen
 
-Wikis:
-- https://twitter.com/ibdknox/status/642896687661318144
+- Wikis:
+  - https://twitter.com/ibdknox/status/642896687661318144
 
-Hate Eclipse:
-- http://www.reddit.com/r/programming/comments/3bawqe/google_ending_support_for_android_developer_tools/
+- Hate Eclipse:
+  - http://www.reddit.com/r/programming/comments/3bawqe/google_ending_support_for_android_developer_tools/
 
-JUnit Lambda:
-- https://www.youtube.com/watch?v=Ai6M5G90Mlg
+- JUnit Lambda:
+  - https://www.youtube.com/watch?v=Ai6M5G90Mlg
 
-Marijn Haverbeke:
-- [Prosemirror](https://github.com/ProseMirror/prosemirror)
+- Marijn Haverbeke:
+  - [Prosemirror](https://github.com/ProseMirror/prosemirror)
 
-Jan Paul Posma:
-- [Visualising program execution](https://www.youtube.com/watch?v=Ml6Dp3F4Inc)
-- [omniscient-debugging](https://github.com/janpaul123/omniscient-debugging)
+- Jan Paul Posma:
+  - [Visualising program execution](https://www.youtube.com/watch?v=Ml6Dp3F4Inc)
+  - [omniscient-debugging](https://github.com/janpaul123/omniscient-debugging)
 
-Oliver Steele:
-- [The IDE Divide](http://blog.osteele.com/posts/2004/11/ides/)
+- Oliver Steele:
+  - [The IDE Divide](http://blog.osteele.com/posts/2004/11/ides/)
