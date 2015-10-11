@@ -36,3 +36,10 @@ NeoVim:
 Installation problems with python:
 * [virtualenv](http://stackoverflow.com/a/13958308/2621536)
 * [How to use `nvim` with Python extension without installing `neovim` python package into system Python](https://github.com/neovim/neovim/issues/3396)
+
+Projects that use the presentation compiler:
+- [Official Scala REPL](https://github.com/scala/scala/tree/2.12.x/src/repl/scala/tools/nsc)
+- [Scala IDE](https://github.com/scala-ide/scala-ide)
+- [Scastie](https://github.com/OlegYch/scastie)
+- [Ammonite](https://github.com/lihaoyi/Ammonite)
+- [ScalaKata](https://github.com/MasseGuillaume/ScalaKata2)
