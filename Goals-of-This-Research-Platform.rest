@@ -1,6 +1,6 @@
 This document contains a non finished list of points that should be resolved by this research platform. Since there is a lot wrong with the tools we have today, how they work together and how they solve our problems the ideas in this document describe as a whole a new model that, once it is implemented, can move productivity - as I imagine it - a big step forward.
 
-.. contents:: Contents of this Document:
+.. contents:: Contents of this document:
 
 Unified Interface
 =================
@@ -62,10 +62,10 @@ Fuse Documentation Tools with IDE Functionality
 
 Nowadays documentation tools are far away from being as good as they could be. There are a few central aspects which should count:
 
-1. Central interchange platform for all sorts of contributions
-1. Documentation needs to be available directly in the IDE
-1. Documentation needs to be interactive
-1. Built-in quality management
+#. Central interchange platform for all sorts of contributions
+#. Documentation needs to be available directly in the IDE
+#. Documentation needs to be interactive
+#. Built-in quality management
 
 Central Interchange Platform for All Sorts of Contributions
 -----------------------------------------------------------
