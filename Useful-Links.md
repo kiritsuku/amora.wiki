@@ -15,9 +15,6 @@ Flexbox:
 * https://philipwalton.github.io/solved-by-flexbox/demos/grids/
 * https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout/Using_CSS_flexible_boxes
 
-Akka:
-* http://doc.akka.io/docs/akka-stream-and-http-experimental/1.0/scala.html
-
 D3:
 * https://github.com/oomagnitude/dashy/tree/master/js/src/main/scala/d3
 * http://bost.ocks.org/mike/bar/3/
