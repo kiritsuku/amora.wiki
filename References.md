@@ -49,7 +49,8 @@ This document contains a list of references, related projects, articles, blog po
 - Oliver Steele:
   - [The IDE Divide](http://blog.osteele.com/posts/2004/11/ides/)
 
-- [Black-Screen (terminal emulator)](https://github.com/shockone/black-screen)
-- [Swiboe (editor)](https://github.com/swiboe/swiboe)
-- [JUnit Lambda](https://www.youtube.com/watch?v=Ai6M5G90Mlg)
-- [Trix (editor)](https://github.com/basecamp/trix):
+- Other interesting projects:
+  - [Black-Screen (terminal emulator)](https://github.com/shockone/black-screen)
+  - [Swiboe (editor)](https://github.com/swiboe/swiboe)
+  - [JUnit Lambda](https://www.youtube.com/watch?v=Ai6M5G90Mlg)
+- [Trix (editor)](https://github.com/basecamp/trix)
