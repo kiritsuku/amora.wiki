@@ -149,7 +149,25 @@ TODO
 Scalable and Reactive Platform
 ==============================
 
-The platform shoudl be interesting to minimalists, i.e. users that already use editors like Vim, Sublime Text etc. in their daily lives but also to out-of-the-box-experience users, i.e. users of IDEs. On the one side additional features shouldn't slow down editing experience or even block users until the IDE has done its job. On the other side a minimal installation should always be able to be upgraded to a more powerful IDE.
+In order to understand this point, we first have to understand different user groups:
+
+- The minimalists. These people like to start with something very simple and like to configure the system to match their needs. Furthermore they have no problem to add modules to the system that give them further behavior which is not yet provided by the default installation. This group of people often use editors like Vim, emacs, sublime text etc. because beside from editing they only provide an API that can be used inside of simple scripts. It is not an accident that such editors provide a healthy, rich and easy to use plugin environments.
+- The out-of-box users. These people like to use what is known as IDEs. An IDE comes with lots of features and in the best case doesn't require further configuration. It means that one can just install an IDE and start working immediately without customizing anything.
+- The customizers that like out-of-box experience. These people are minimalists but nevertheless like the features of IDEs and like to configure their environment in a way that best fits both directions. These people especially like to understand how the entire system fits together but don't necessarily care about specific details. Users of Vim or emacs often fit into this group since they can use a lot of powerful plugins but don't loose control to these plugins.
+
+As we will see, the last group is the one that is mostly ignored by our todays tools and the reason why this document exists. To understand why the first two groups are not enough, we first want to have a look to the group of the minimalists:
+
+- Most editors have the problem that they can't scale. If you add lots of plugins to these environments you easily get into a dependency hell between the plugins. Often, the plugins are written in dynamically typed languages and therefore have scoping problems of variables and configurations. Furthermore, updating these plugins is only easy as long as the plugin itself doesn't depend on other plugins. The moment when you have transitive dependencies you need a powerful plugin manager that can handle all of the dependencies. Such plugin managers are most of the time not part of the editors and therefore scaling them up is extremely difficult.
+- Knowing which plugins are of high quality is often not easy. One can rely on how many Github stars a plugin has but if a plugin works together with other plugins is still not easy to find out.
+- One needs to understand the design choices of a plugin in order to use it effectively. Getting this knowledge can take a long time. In case a plugin relies on dependencies which are not available in a given system, the plugin can't be used at all. Finding out about these things requires to read the documentation of the project, which not always exist. In a worse case one even has to test the plugin first. This is surely not an optimal solution.
+
+Out-of-the-box users 
+
+- For IDEs on the other hand, most of the work about how to put all details together is done by the IDE developers and therefore doesn't need to be done by users.
+
+- However, in practice the out-of-box experience comes with a price.
+
+The platform should be interesting to minimalists, i.e. users that already use editors like Vim, Sublime Text etc. in their daily lives but also to out-of-the-box-experience users, i.e. users of IDEs. On the one side additional features shouldn't slow down editing experience or even block users until the IDE has done its job. On the other side a minimal installation should always be able to be upgraded to a more powerful IDE.
 
 TODO
 
