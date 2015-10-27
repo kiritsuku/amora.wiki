@@ -55,3 +55,6 @@ This document contains a list of references, related projects, articles, blog po
 - Discussions:
   - [Standard interface between a text editor and an IDE?](https://www.reddit.com/r/programming/comments/3o4o59/standard_interface_between_a_text_editor_and_an/)
   - [Hate Eclipse](http://www.reddit.com/r/programming/comments/3bawqe/google_ending_support_for_android_developer_tools/)
+
+- Ideas:
+  - [Incremental Lexer for IDE](http://blog.haskell-exists.com/yuras/posts/incremental-lexer.html)
