@@ -54,3 +54,6 @@ This document contains a list of references, related projects, articles, blog po
   - [Swiboe (editor)](https://github.com/swiboe/swiboe)
   - [JUnit Lambda](https://www.youtube.com/watch?v=Ai6M5G90Mlg)
   - [Trix (editor)](https://github.com/basecamp/trix)
+
+- Discussions:
+  - [Standard interface between a text editor and an IDE?](https://www.reddit.com/r/programming/comments/3o4o59/standard_interface_between_a_text_editor_and_an/)
