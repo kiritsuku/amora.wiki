@@ -46,14 +46,19 @@ This document contains a list of references, related projects, articles, blog po
 - Oliver Steele:
   - [The IDE Divide](http://blog.osteele.com/posts/2004/11/ides/)
 
+- Indexer ideas/related projects:
+  - [Kythe](https://github.com/google/kythe)
+  - [Ensime Graph Indexer](https://github.com/ensime/ensime-server/issues/1133)
+  - [Ensime Indexer](https://github.com/ensime/ensime-server/issues/1136)
+  - [extractor](https://github.com/matanster/extractor) - sbt type relationships
+  - [scaps](https://github.com/scala-search/scaps) - Hoogle for Scala
+
 - Other interesting projects:
   - [Black-Screen (terminal emulator)](https://github.com/shockone/black-screen)
   - [Swiboe (editor)](https://github.com/swiboe/swiboe)
   - [JUnit Lambda](https://www.youtube.com/watch?v=Ai6M5G90Mlg)
   - [Trix (editor)](https://github.com/basecamp/trix)
   - [Haskell IDE Engine](https://github.com/haskell/haskell-ide-engine)
-  - [sbt type relationships](https://github.com/matanster/extractor)
-  - [scaps](https://github.com/scala-search/scaps) - Hoogle for Scala
 
 - Discussions:
   - [Standard interface between a text editor and an IDE?](https://www.reddit.com/r/programming/comments/3o4o59/standard_interface_between_a_text_editor_and_an/)
