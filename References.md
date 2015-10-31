@@ -51,7 +51,7 @@ This document contains a list of references, related projects, articles, blog po
   - [Swiboe (editor)](https://github.com/swiboe/swiboe)
   - [JUnit Lambda](https://www.youtube.com/watch?v=Ai6M5G90Mlg)
   - [Trix (editor)](https://github.com/basecamp/trix)
-  - [Haskell IDE](https://github.com/haskell/haskell-ide)
+  - [Haskell IDE Engine](https://github.com/haskell/haskell-ide-engine)
   - [sbt type relationships](https://github.com/matanster/extractor)
   - [scaps](https://github.com/scala-search/scaps) - Hoogle for Scala
 
