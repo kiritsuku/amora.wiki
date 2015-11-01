@@ -141,8 +141,12 @@ Semantic Web
 
 TODO
 
-Resource Identifiers (RIs) and Resource Components (RCs)
-========================================================
+Scalable Communication
+======================
+- Resource Identifiers (RIs)
+- Resource Components (RCs)
+- queries (e.g. `find all references of class x`)
+- commands (e.g. `compile x`)
 
 TODO
 
