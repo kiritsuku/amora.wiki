@@ -46,11 +46,12 @@ This document contains a list of references, related projects, articles, blog po
 - Oliver Steele:
   - [The IDE Divide](http://blog.osteele.com/posts/2004/11/ides/)
 
-- ideas/related projects about Indexer:
+- Query/Indexer API:
   - [Ensime Graph Indexer](https://github.com/ensime/ensime-server/issues/1133)
   - [Ensime Indexer](https://github.com/ensime/ensime-server/issues/1136)
   - [extractor](https://github.com/matanster/extractor) - sbt type relationships
   - [scaps](https://github.com/scala-search/scaps) - Hoogle for Scala
+  - [Querying a graph database instead of using GHC-API?](https://github.com/haskell/haskell-ide-engine/issues/10)
 
 - Other interesting projects:
   - [Black-Screen (terminal emulator)](https://github.com/shockone/black-screen)
