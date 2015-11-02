@@ -40,3 +40,8 @@ Projects that use the presentation compiler:
 - [Scastie](https://github.com/OlegYch/scastie)
 - [Ammonite](https://github.com/lihaoyi/Ammonite)
 - [ScalaKata](https://github.com/MasseGuillaume/ScalaKata2)
+
+3D Graphics in the Browser:
+- [Mathbox](https://gitgud.io/unconed/mathbox/tree/master)
+- [Three.js](http://threejs.org/)
+- [Acko](http://acko.net/)
