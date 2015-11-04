@@ -120,7 +120,7 @@ Once the points about "Unified Interface" and "Fuse Documentation Tools with IDE
 Semantic Web
 ------------
 
-If we look to web technologies, we can see that the web slowly moves away from unstructured data towards structured ones, the so called "web components":http://webcomponents.org/. They basically have the power to allow our tools to understand the web semantically. Without web components, complex heuristics need to be developed if a computer should given the power to understand anything that is going on on a website. With web components, our computers can just match on the name of the web component to know instantly what a web component is supposed to do. Adding the possibility to understand web components to our tools can give us powers we never had had before.
+If we look to web technologies, we can see that the web slowly moves away from unstructured data towards structured ones, the so called [web components](http://webcomponents.org/). They basically have the power to allow our tools to understand the web semantically. Without web components, complex heuristics need to be developed if a computer should given the power to understand anything that is going on on a website. With web components, our computers can just match on the name of the web component to know instantly what a web component is supposed to do. Adding the possibility to understand web components to our tools can give us powers we never had had before.
 
 As an example, imagine that StackOverflow is written only with web components. The source code of a question could look like this:
 
@@ -202,8 +202,6 @@ Out-of-the-box users
 - However, in practice the out-of-box experience comes with a price.
 
 The platform should be interesting to minimalists, i.e. users that already use editors like Vim, Sublime Text etc. in their daily lives but also to out-of-the-box-experience users, i.e. users of IDEs. On the one side additional features shouldn't slow down editing experience or even block users until the IDE has done its job. On the other side a minimal installation should always be able to be upgraded to a more powerful IDE.
-
-TODO
 
 First Class Build Tool Integration
 ==================================
