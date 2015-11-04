@@ -115,6 +115,13 @@ Decentralized Content Hosting Platform for Semantic Information
 
 Usually both users and content creators have to use question and answer sites (Stackoverflow, ...), code hosting sites (Github, ...), library hosting sites (Maven Central, ...), personal documentation (Github sites, other hosting platforms, ...), mailing lists, forums, social networks or search engines in order to provide or find content. It is a huge problem that there exist no tool that can access all of these sites at once. Search engines come closest to a central content finding platform but they have the problem that they can't provide semantic information.
 
+Once the points about "Unified Interface" and "Fuse Documentation Tools with IDE Functionality" are realized, it shouldn't be very difficult anymore to receive arbitrary information from anywhere and to store them wherever one likes.
+
+Semantic Web
+------------
+
+If we look to web technologies, we can see that the web slowly moves away from unstructured data towards structured ones, the so called "web components":http://webcomponents.org/. They basically have the power to allow our tools to understand the web semantically. Without web components, complex heuristics need to be developed if a computer should given the power to understand anything that is going on on a website. With web components, our computers can just match on the name of the web component to know instantly what a web component is supposed to do. Adding the possibility to understand web components to our tools can give us powers we never had had before.
+
 TODO
 
 Modal Navigating
@@ -133,11 +140,6 @@ Modular Architecture
 
 - Scaling platform by the need of the user. IDE users have different needs than editor-only users.
 - Trading platform for modules
-
-TODO
-
-Semantic Web
-============
 
 TODO
 
