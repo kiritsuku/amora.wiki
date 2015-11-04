@@ -120,11 +120,11 @@ Once the points about "Unified Interface" and "Fuse Documentation Tools with IDE
 Semantic Web
 ------------
 
-If we look to web technologies, we can see that the web slowly moves away from unstructured data towards structured ones, the so called [web components](http://webcomponents.org/). They basically have the power to allow our tools to understand the web semantically. Without web components, complex heuristics need to be developed if a computer should given the power to understand anything that is going on on a website. With web components, our computers can just match on the name of the web component to know instantly what a web component is supposed to do. Adding the possibility to understand web components to our tools can give us powers we never had had before.
+If we look to web technologies, we can see that the web slowly moves away from unstructured data towards structured ones, the so called `web components <http://webcomponents.org/>`_. They basically have the power to allow our tools to understand the web semantically. Without web components, complex heuristics need to be developed if a computer should given the power to understand anything that is going on on a website. With web components, our computers can just match on the name of the web component to know instantly what a web component is supposed to do. Adding the possibility to understand web components to our tools can give us powers we never had had before.
 
 As an example, imagine that StackOverflow is written only with web components. The source code of a question could look like this:
 
-```
+```html
 <body>
   <question id="2987137">
     <user id="9862364" />
@@ -170,8 +170,8 @@ Modular Architecture
 
 TODO
 
-Scalable Communication
-======================
+Unified Protocol for all Components
+===================================
 
 - Resource Identifiers (RIs)
 - Resource Components (RCs)
