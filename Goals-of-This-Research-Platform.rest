@@ -122,7 +122,34 @@ Semantic Web
 
 If we look to web technologies, we can see that the web slowly moves away from unstructured data towards structured ones, the so called "web components":http://webcomponents.org/. They basically have the power to allow our tools to understand the web semantically. Without web components, complex heuristics need to be developed if a computer should given the power to understand anything that is going on on a website. With web components, our computers can just match on the name of the web component to know instantly what a web component is supposed to do. Adding the possibility to understand web components to our tools can give us powers we never had had before.
 
-TODO
+As an example, imagine that StackOverflow is written only with web components. The source code of a question could look like this:
+
+```
+<body>
+  <question id="2987137">
+    <user id="9862364" />
+    <content>
+      content of the question
+    </content>
+    <tags>
+      <tag name="scala" />
+      <tag name="programming" />
+    </tags>
+  </question>
+  <answer id="2356345">
+    <user id="1097288" />
+    <content>
+      some text
+      <codeblock lang="scala">
+        val x = 0
+      </codeblock>
+    </content>
+  </answer>
+  <!-- more answers -->
+</body>
+```
+
+Just by looking at the code we immediately know everything we need to know. A tool can extract the information that the users has a question about the programming language Scala. This means that the tools can enable Scala specific features directly on top of the website. There would be no need for the provider of the HTML code to implement their own syntax highlighting anymore for example - the tool that understands web components can do it. In case the web component are implemented in a library, it would also mean that new websites would take advantage of the provided functionality out of the box - in case they implement their own web components, the tools of course would first have to learn about them.
 
 Modal Navigating
 ================
