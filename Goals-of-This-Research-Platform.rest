@@ -173,7 +173,7 @@ TODO define full specification for an RI
 
 Since all RIs delegate the logic to the components of the system, these components shall be called Resource Components (RCs). An RC consists of the following parts:
 
-- Id: A unique string that identifies the RC. It can contain "a-zA-Z0-9_"
+- Id: A unique string that identifies the RC. It can contain ``a-zA-Z0-9_``
 - Parent: A string that identifies another RC. A parent specifies the namespace of all its child RCs.
 - Imports: A list of strings that do all specify another RC. Imports are dependencies to other RCs and need to be loaded before the RC with the imports can be used.
 
