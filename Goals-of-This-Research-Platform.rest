@@ -196,13 +196,13 @@ As we will see, the last group is the one that is mostly ignored by our todays t
 - Knowing which plugins are of high quality is often not easy. One can rely on how many Github stars a plugin has but if a plugin works together with other plugins is still not easy to find out.
 - One needs to understand the design choices of a plugin in order to use it effectively. Getting this knowledge can take a long time. In case a plugin relies on dependencies which are not available in a given system, the plugin can't be used at all. Finding out about these things requires to read the documentation of the project, which not always exist. In a worse case one even has to test the plugin first. This is surely not an optimal solution.
 
-Out-of-the-box users 
+If minimalists have to fight with these problems, why are out-of-the-box users not automatically more happier? This can be explained by these points: 
 
-- For IDEs on the other hand, most of the work about how to put all details together is done by the IDE developers and therefore doesn't need to be done by users.
+- For IDEs, most of the work about how to put all details together is done by the IDE developers and therefore doesn't need to be done by users.
+- However, in practice the out-of-box experience comes with a price. Startup times increase because more plugins need to be loaded and higher memory+cpu consumption can be observed too.
+- IDEs generally have the problem that users can't specify which features they want to use in practice. All features are always available and even if they are unused they need to be loaded by the computer.
 
-- However, in practice the out-of-box experience comes with a price.
-
-The platform should be interesting to minimalists, i.e. users that already use editors like Vim, Sublime Text etc. in their daily lives but also to out-of-the-box-experience users, i.e. users of IDEs. On the one side additional features shouldn't slow down editing experience or even block users until the IDE has done its job. On the other side a minimal installation should always be able to be upgraded to a more powerful IDE.
+Because of the above points, the questions arises if it is not possible to unite the best of both worlds but leave out all of the drawbacks. A platform which could achieve this would be interesting to the group of customizers that like out-of-box experience. In fact, such a platform would be interesting to all three groups. With the characteristic that every feature can be enabled or disabled on the fly, the platform would be interesting to minimalists, i.e. users that already use editors like Vim or Sublime Text in their daily lives. By considering from the very beginning that plugins need to work together in order to work correctly in a larger system, the platform would be interesting to IDE users. Plugins that are responsible for a slowdown of the editing experience or even have the property of blocking users entirely - be it because of bugs or because the plugin simply has a lot of work do to - can be easily disabled and therefore allow users to scale down whenever they want (which may be the case on if multiple computers are used for the same configuration, where the computers have different power levels).
 
 First Class Build Tool Integration
 ==================================
