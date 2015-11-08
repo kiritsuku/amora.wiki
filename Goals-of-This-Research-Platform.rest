@@ -33,35 +33,6 @@ In the following there is an overview of the architecture:
 
 As one can see, all tools in the backend layer are hidden between an unified interface, which is used by different tools in the presentation layer. The presentation layer is meant to be lightweight. It should mostly provide rendering, displaying and user interaction logic. All the data should be stored in the backend layer, were it can easily be shared between multiple frontends.
 
-Unite Editor with Browser
-.........................
-
-Browsers have become powerful platforms - they are finally able to handle the needs of a complex application like an IDE. Not only can they display an editor, they can also render all sort of things - from 2D images to 3D games. Obviously we want to have this power in our IDE. Rendering the commit and branch history of a version control system as a real graph and not just as some ASCII text, rendering the dependency relationships of the classes in our application as a 3D star universe or directly editing the rendered HTML output of our Markdown code are only some of the possibilities modern Browsers can give us. We could literally display everything in any way we like.
-
-Nevertheless, these features don't come for free. If we would implement these features poorly slow performance and huge memory usage would be the result. This is the point where the unified interface to our tooling infrastructure comes to mind. The data would be stored in the backend in an efficient and distinct way. Mapping functions need to be responsible for converting user actions in the UI that operate on rendered data to a internal distinct representation and back again to the rendered output once the internal data changed.
-
-In order that such a mapping can work at all, everything needs to be treated as an editor. Navigating through a text file or editing it should make no difference to navigating or editing a directory explorer or the history view of a VCS. By wiring the mapping functions, which convert from rendered content to internal one and vice versa, we could switch between an arbitrary number of representation on the presentation layer, without changing the representation of the internal data. This is depicted by the following picture:
-
-```
-         +------+   +-------------------+   +-------+   +-------+
-         | Text |   | Rendered Markdown |   | Graph |   | <...> |
-         +--+---+   +---------+---------+   +---+---+   +---+---+
-            |                 |                 |           |
-            +-----------------+---------+-------+-----------+
-                                        |
-                            +-----------+-------------+
-                            | Internal Data Structure |
-                            +-----------+-------------+
-                                        |
-    +-------------+-------------------+-+----------------+---------------+------------+
-    |             |                   |                  |               |            |
-+---+--+   +------+------+   +--------+-------+   +------+------+   +----+----+   +---+---+
-| File |   | Remote File |   | Multiple Files |   | Web Service |   | Process |   | <...> |
-+------+   +-------------+   +----------------+   +-------------+   +---------+   +-------+
-```
-
-As one can see, it doesn't matter how and where a file is stored. There is one single data structure that allows different representations to synchronize their state. It no longer matters if a text editor really represents text, it could also represent rendered HTML code or rendered Markdown code. With this model it is trivially possible to even render different parts of an editor in different ways. A string literal that contains a SQL query can be rendered with SQL highlighting, while the rest of the document are still highlighted by the host language. A doc comment could be converted to HTML and then directly displayed and edited in the editor - users no longer would have to learn and use the data representation that can be understood by the parser of the doc comment.
-
 Component-Oriented Architecture
 -------------------------------
 
@@ -88,8 +59,12 @@ Usually both users and content creators have to use question and answer sites (S
 
 Once the points about "Unified Interface" and "Fuse Documentation Tools with IDE Functionality" are realized, it shouldn't be very difficult anymore to receive arbitrary information from anywhere and to store them wherever one likes.
 
+TODO the second mentioned point is not available at this point
+
 Semantic Web
 ............
+
+TODO this subsection should net be needed
 
 If we look to web technologies, we can see that the web slowly moves away from unstructured data towards structured ones, the so called `web components <http://webcomponents.org/>`_. They basically have the power to allow our tools to understand the web semantically. Without web components, complex heuristics need to be developed if a computer should given the power to understand anything that is going on on a website. With web components, our computers can just match on the name of the web component to know instantly what a web component is supposed to do. Adding the possibility to understand web components to our tools can give us powers we never had had before.
 
@@ -126,6 +101,36 @@ Further Goals
 =============
 
 These goals are non essential, i.e. they can be implemented on top of the main goals but are not needed to implement the other goals.
+
+Unite Editor with Browser
+-------------------------
+
+Browsers have become powerful platforms - they are finally able to handle the needs of a complex application like an IDE. Not only can they display an editor, they can also render all sort of things - from 2D images to 3D games. Obviously we want to have this power in our IDE. Rendering the commit and branch history of a version control system as a real graph and not just as some ASCII text, rendering the dependency relationships of the classes in our application as a 3D star universe or directly editing the rendered HTML output of our Markdown code are only some of the possibilities modern Browsers can give us. We could literally display everything in any way we like.
+
+Nevertheless, these features don't come for free. If we would implement these features poorly slow performance and huge memory usage would be the result. This is the point where the unified interface to our tooling infrastructure comes to mind. The data would be stored in the backend in an efficient and distinct way. Mapping functions need to be responsible for converting user actions in the UI that operate on rendered data to a internal distinct representation and back again to the rendered output once the internal data changed.
+
+In order that such a mapping can work at all, everything needs to be treated as an editor. Navigating through a text file or editing it should make no difference to navigating or editing a directory explorer or the history view of a VCS. By wiring the mapping functions, which convert from rendered content to internal one and vice versa, we could switch between an arbitrary number of representation on the presentation layer, without changing the representation of the internal data. This is depicted by the following picture:
+
+```
+         +------+   +-------------------+   +-------+   +-------+
+         | Text |   | Rendered Markdown |   | Graph |   | <...> |
+         +--+---+   +---------+---------+   +---+---+   +---+---+
+            |                 |                 |           |
+            +-----------------+---------+-------+-----------+
+                                        |
+                            +-----------+-------------+
+                            | Internal Data Structure |
+                            +-----------+-------------+
+                                        |
+    +-------------+-------------------+-+----------------+---------------+------------+
+    |             |                   |                  |               |            |
++---+--+   +------+------+   +--------+-------+   +------+------+   +----+----+   +---+---+
+| File |   | Remote File |   | Multiple Files |   | Web Service |   | Process |   | <...> |
++------+   +-------------+   +----------------+   +-------------+   +---------+   +-------+
+```
+
+As one can see, it doesn't matter how and where a file is stored. There is one single data structure that allows different representations to synchronize their state. It no longer matters if a text editor really represents text, it could also represent rendered HTML code or rendered Markdown code. With this model it is trivially possible to even render different parts of an editor in different ways. A string literal that contains a SQL query can be rendered with SQL highlighting, while the rest of the document are still highlighted by the host language. A doc comment could be converted to HTML and then directly displayed and edited in the editor - users no longer would have to learn and use the data representation that can be understood by the parser of the doc comment.
+
 
 Fuse Documentation Tools with IDE Functionality
 -----------------------------------------------
