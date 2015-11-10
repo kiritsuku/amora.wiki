@@ -135,12 +135,7 @@ As one can see, it doesn't matter how and where a file is stored. There is one s
 Fuse Documentation Tools with IDE Functionality
 -----------------------------------------------
 
-Nowadays documentation tools are far away from being as good as they could be. There are a few central aspects which should count:
-
-#. Central interchange platform for all sorts of contributions
-#. Documentation needs to be available directly in the IDE
-#. Documentation needs to be interactive
-#. Built-in quality management
+Nowadays documentation tools are far away from being as good as they could be. This sections mentions a few central aspects which should be the foundations for better tooling support.
 
 Central Interchange Platform for All Sorts of Contributions
 ...........................................................
