@@ -46,6 +46,10 @@ This document contains a list of references, related projects, articles, blog po
 - Oliver Steele:
   - [The IDE Divide](http://blog.osteele.com/posts/2004/11/ides/)
 
+- Martin Odersky:
+  - [Dotty](https://github.com/lampepfl/dotty)
+  - [Compilers are Databases](https://www.youtube.com/watch?v=WxyyJyB_Ssc)
+
 - Query/Indexer API:
   - [Ensime Graph Indexer](https://github.com/ensime/ensime-server/issues/1133)
   - [Ensime Indexer](https://github.com/ensime/ensime-server/issues/1136)
