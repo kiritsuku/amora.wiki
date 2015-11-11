@@ -63,6 +63,7 @@ This document contains a list of references, related projects, articles, blog po
   - [JUnit Lambda](https://www.youtube.com/watch?v=Ai6M5G90Mlg)
   - [Trix (editor)](https://github.com/basecamp/trix)
   - [Haskell IDE Engine](https://github.com/haskell/haskell-ide-engine)
+    - [Queries and Commands Model](https://gist.github.com/epost/de87e67558a18de6716a)
   - [Kythe](https://github.com/google/kythe)
 
 - Discussions:
