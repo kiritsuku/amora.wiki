@@ -193,6 +193,8 @@ Built-in quality management
 
 A platform where a lot of people contribute needs some form of quality management of the content. It can be an automatic one, a manual one or a mix of both. The automatic approach has limitations, since computers do not understand information in a semantic way. With heuristics it would be possible to filter out especially spam content but a manual approach is for sure required for everything that goes beyond that. The principle behind StackOverflow, which relies on up- and downvoting and volunteers that sort out reported content, works very well and therefore should also be supported.
 
+TODO mention how quality management solves the problem about choice (not all people want to have choose which module they should use, the want to use a default one)
+
 Modal Navigating
 ----------------
 
