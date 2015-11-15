@@ -155,6 +155,8 @@ Central Interchange Platform for All Sorts of Contributions
 
 This point is a huge milestone and not easy to implement, but absolutely necessary if the subsequent points need to be moved to reality. Instead of forcing every user to host their own website with their documentation, they should all contribute to a single system, which potentially can remove huge contribution barriers.
 
+TODO fix diagram
+
 ```
 +---------+   +---------+   +---------+
 | User 11 |   | User 12 |   | User 1N |
