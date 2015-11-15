@@ -54,8 +54,12 @@ TODO define full specification for an RC
 
 TODO mention how queries (e.g. ``find all references of class x``) and commands (e.g. ``compile x``) translate to RCs and RIs
 
+TODO mention how a module system for a language would work together with RIs and RCs
+
 Decentralized Content Hosting Platform for Semantic Information
 ---------------------------------------------------------------
+
+TODO replace this section by next section, the current one is not really fundamental to the platform
 
 Usually both users and content creators have to use question and answer sites (Stackoverflow, ...), code hosting sites (Github, ...), library hosting sites (Maven Central, ...), personal documentation (Github sites, other hosting platforms, ...), mailing lists, forums, social networks or search engines in order to provide or find content. It is a huge problem that there exist no tool that can access all of these sites at once. Search engines come closest to a central content finding platform but they have the problem that they can't provide semantic information.
 
@@ -98,6 +102,11 @@ As an example, imagine that StackOverflow is written only with web components. T
 ```
 
 Just by looking at the code we immediately know everything we need to know. A tool can extract the information that the users has a question about the programming language Scala. This means that the tools can enable Scala specific features directly on top of the website. There would be no need for the provider of the HTML code to implement their own syntax highlighting anymore for example - the tool that understands web components can do it. In case the web component are implemented in a library, it would also mean that new websites would take advantage of the provided functionality out of the box - in case they implement their own web components, the tools of course would first have to learn about them.
+
+Notion of Time / Decentralized Nature
+=====================================
+
+TODO section missing
 
 Further Goals
 =============
