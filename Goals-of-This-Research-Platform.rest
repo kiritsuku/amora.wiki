@@ -104,9 +104,11 @@ As an example, imagine that StackOverflow is written only with web components. T
 Just by looking at the code we immediately know everything we need to know. A tool can extract the information that the users has a question about the programming language Scala. This means that the tools can enable Scala specific features directly on top of the website. There would be no need for the provider of the HTML code to implement their own syntax highlighting anymore for example - the tool that understands web components can do it. In case the web component are implemented in a library, it would also mean that new websites would take advantage of the provided functionality out of the box - in case they implement their own web components, the tools of course would first have to learn about them.
 
 Notion of Time / Decentralized Nature
-=====================================
+-------------------------------------
 
-TODO section missing
+TODO the spec for RCs and RIs not only needs to handle static but also dynamic content
+
+TODO mention how a decentralized platform needs a notion of time to work properly (i.e reloading of components and components that change over time)
 
 Further Goals
 =============
