@@ -197,6 +197,11 @@ A platform where a lot of people contribute needs some form of quality managemen
 
 TODO mention how quality management solves the problem about choice (not all people want to have choose which module they should use, the want to use a default one)
 
+User Feedback
+.............
+
+TODO Users need to have the chance to easily give feedback about bugs and about their general happiness with the software they use.
+
 Modal Navigating
 ----------------
 
