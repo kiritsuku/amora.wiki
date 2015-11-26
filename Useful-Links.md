@@ -45,6 +45,7 @@ Projects that use the presentation compiler:
 - [Mathbox](https://gitgud.io/unconed/mathbox/tree/master)
 - [Three.js](http://threejs.org/)
 - [Acko](http://acko.net/)
+- [WebGLStudio.js](http://webglstudio.org/)
 
 Interesting specs for possible protocol/indexer implementations:
 - [RDF](https://en.wikipedia.org/wiki/Resource_Description_Framework)
