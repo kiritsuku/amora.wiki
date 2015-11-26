@@ -45,3 +45,8 @@ Projects that use the presentation compiler:
 - [Mathbox](https://gitgud.io/unconed/mathbox/tree/master)
 - [Three.js](http://threejs.org/)
 - [Acko](http://acko.net/)
+
+Interesting specs for possible protocol/indexer implementations:
+- [RDF](https://en.wikipedia.org/wiki/Resource_Description_Framework)
+- [OWL](https://en.wikipedia.org/wiki/Web_Ontology_Language)
+- [Banana-rdf](https://github.com/banana-rdf/banana-rdf)
