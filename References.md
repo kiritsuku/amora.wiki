@@ -76,3 +76,4 @@ This document contains a list of references, related projects, articles, blog po
 - Ideas:
   - [Incremental Lexer for IDE](http://blog.haskell-exists.com/yuras/posts/incremental-lexer.html)
   - [Lazy Functional Incremental Parsing](http://www.cse.chalmers.se/%7Ebernardy/FunctionalIncrementalParsing.pdf)
+  - [The convergence of compilers, build systems and package managers](http://blog.ezyang.com/2015/12/the-convergence-of-compilers-build-systems-and-package-managers/)
