@@ -58,10 +58,10 @@ This document contains a list of references, related projects, articles, blog po
   - [Querying a graph database instead of using GHC-API?](https://github.com/haskell/haskell-ide-engine/issues/10)
 
 - Other interesting projects:
-  - [Black-Screen (terminal emulator)](https://github.com/shockone/black-screen)
-  - [Swiboe (editor)](https://github.com/swiboe/swiboe)
+  - [Black-Screen](https://github.com/shockone/black-screen) (terminal emulator)
+  - [Swiboe](https://github.com/swiboe/swiboe) (editor)
   - [JUnit Lambda](https://www.youtube.com/watch?v=Ai6M5G90Mlg)
-  - [Trix (editor)](https://github.com/basecamp/trix)
+  - [Trix](https://github.com/basecamp/trix) (editor)
   - [Haskell IDE Engine](https://github.com/haskell/haskell-ide-engine)
     - [Queries and Commands Model](https://gist.github.com/epost/de87e67558a18de6716a)
   - [Kythe](https://github.com/google/kythe)
