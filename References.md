@@ -22,7 +22,8 @@ This document contains a list of references, related projects, articles, blog po
     - https://www.youtube.com/watch?v=L6iUm_Cqx2s
     - http://www.chris-granger.com/2014/03/27/toward-a-better-programming/
   - Eve
-    - https://github.com/witheve/Eve/blob/dev/design/bibliography.md
+    - [Bibliography](https://github.com/witheve/Eve/blob/dev/design/bibliography.md)
+    - [In Search of Tomorrow](https://www.youtube.com/watch?v=VZQoAKJPbh8)
 
 - Andrew Sorensen:
   - [Extempore](http://extempore.moso.com.au/)
