@@ -248,3 +248,8 @@ All modern IDEs include their own build tools, which are completely incompatible
 - The metafiles often can be generated automatically but too often they need to be created or edited manually by the user in a cumbersome way. As discussed in the previous point, this is because the build tools are incompatible to each other.
 
 These problems in practice are the reason why a lot of people ignore IDEs completely because they don't want to invest time to "fix the IDE". People already have projects and the IDE should be able to understand these projects immediately without another configuration step. With the help of RIs and RCs such an immediate understanding should be easy to implement. We only need RCs for the most important build steps (compiling, running, debugging etc.) and we are done. The IDE simply forwards all the work to the external build tool and communicates with it through RCs. Since all other components of the IDE already understand RCs, they simply can understand all of the information of the build tool. Incompatibilities are gone and users can concentrate on fixing their programs instead of fixing the IDE.
+
+Influence Software Development Culture to Value OSS More
+--------------------------------------------------------
+
+TODO
