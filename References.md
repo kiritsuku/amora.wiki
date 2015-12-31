@@ -70,6 +70,8 @@ This document contains a list of references, related projects, articles, blog po
     - [Reddit discussion](https://www.reddit.com/r/programming/comments/3v0bev/eclipse_che_next_generation_eclipse_ide/)
     - [HN discussion](https://news.ycombinator.com/item?id=10653258)
   - [Scaled](https://github.com/scaled/scaled) (editor)
+  - [Nvim](https://github.com/neovim/neovim)
+    - [NyaoVim](https://github.com/rhysd/NyaoVim)
 
 - Discussions:
   - [Standard interface between a text editor and an IDE?](https://www.reddit.com/r/programming/comments/3o4o59/standard_interface_between_a_text_editor_and_an/)
